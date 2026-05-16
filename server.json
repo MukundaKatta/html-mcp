@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MukundaKatta/html",
+  "description": "MCP server: strip HTML tags, extract plain text, and sanitize HTML.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/MukundaKatta/html-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/MukundaKatta/html-mcp",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@mukundakatta/html-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
